@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Home - Student Management System</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    body {
+        background: #f1f5f9;
+        font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+        background: #172554;
+    }
+
+    .hero {
+        background: linear-gradient(135deg, #172554, #2563eb);
+        color: white;
+        padding: 100px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        font-weight: bold;
+    }
+
+    .hero p {
+        font-size: 18px;
+        margin-top: 15px;
+    }
+
+    .feature-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+        height: 100%;
+        transition: 0.3s;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .feature-card h4 {
+        color: #172554;
+        font-weight: bold;
+    }
+
+    footer {
+        background: #172554;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        margin-top: 60px;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="{% url 'home' %}">
+            Student Management
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="{% url 'home' %}">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'user_login' %}">
+                        Login
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="btn btn-success ms-lg-2" href="{% url 'register' %}">
+                        Register
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <div class="container">
+
+        <h1>Welcome to Student Management System</h1>
+
+        <p>
+            Manage Student Records Easily and Efficiently.
+        </p>
+
+        <div class="mt-4">
+
+            <a href="{% url 'user_login' %}" class="btn btn-light btn-lg me-2">
+                Login
+            </a>
+
+            <a href="{% url 'register' %}" class="btn btn-success btn-lg">
+                Get Started
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Features Section -->
+<section class="container my-5">
+
+    <h2 class="text-center fw-bold mb-5" style="color:#172554;">
+        Our Features
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="feature-card text-center">
+
+                <h4>Student Records</h4>
+
+                <p>
+                    Add and manage student information easily.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="feature-card text-center">
+
+                <h4>Search Students</h4>
+
+                <p>
+                    Search student records quickly by name or email.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="feature-card text-center">
+
+                <h4>Update Records</h4>
+
+                <p>
+                    Update and delete student information whenever required.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+
+    <p class="mb-0">
+        © 2026 Student Management System | All Rights Reserved
+    </p>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
